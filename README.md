@@ -31,6 +31,20 @@ The test configuration is one Windows PC, a randomized Default island, ten point
 
 The Red client sees its own hand and public play, without reading your screen. Codex receives game events, chat and Red's cards as task context. Tool output can reveal Red's cards to anyone following the Codex session. Stay in Pioneers for a fair game and keep personal information out of chat.
 
+## Acknowledgments
+
+Pioneers Companion builds on the work of the developers and contributors of [Pioneers](https://pio.sourceforge.net/), a free and open-source implementation of the classic settlement and trading board game.
+
+Special thanks to Dave Cole, Roland Clobus, Bas Wijnen, and all the developers, maintainers, translators, artists, and contributors who have made Pioneers available to the community.
+
+Pioneers Companion is an independent project and is not affiliated with or endorsed by the Pioneers development team.
+
+## License
+
+Pioneers Companion is released under the [MIT License](LICENSE).
+
+Pioneers is distributed separately under the GNU General Public License. All rights in Pioneers remain with their respective copyright holders.
+
 This is an early playtest. Moves may take time. If play stalls, ask Codex to inspect status before repeating a move. Report the game phase, expected behavior, observed behavior and any error, omitting private cards, chat, account details and local paths. In particular, please tell us whether you finished a game without manually prompting Red each turn.
 
 For a setup check without starting a game, run `python -B play.py check` in this folder. A custom location works with `python -B play.py --folder "D:\Games\pioneers-15.6-portable" check`. The optional `python -B play.py test` uses a temporary server and two windowless seats. See [technical notes](TECHNICAL.md) for protocol and test details.
